@@ -1,0 +1,65 @@
+ .nav2{
+    display: flex;
+    justify-content: space-evenly;
+    
+ }
+ .i1:hover {
+    transition: 3s;
+    transform: scale(1.2);
+
+}
+
+.i2:hover {
+    transition: 3s;
+    transform: scale(1.2);
+}
+
+.i3:hover {
+    transition: 3s;
+    transform: scale(1.2);
+
+}
+.bg{
+    background-image: url("https://www.lavamobiles.com/_next/image?url=https%3A%2F%2Fhotfixapi.lavamobiles.com%2Fstorage%2Fmedia%2Fwork%2Fimage_banner%2Fnew-launches-1721025658.webp&w=3840&q=75");
+
+
+    height: 750px;
+    width: 100%;
+    font-weight: bolder;
+    font-style: normal;
+    color: white;
+  
+    /* text-align: center; */
+    background-repeat: no-repeat;
+    vertical-align: middle;
+
+}
+.p1{
+    text-align: center;
+    color: white;
+
+
+}
+   .s1:hover{
+    background-color: darkcyan;
+   }
+.G1{
+    
+  float:right;
+}
+.container21 {
+    display: flex;
+    gap: 200px;
+    margin-left: 40px;
+    background-color: black;
+    color: white;
+}
+body{
+    background-color: black;
+}
+
+.p123 {
+    margin-left: 40px;
+    background-color: black;
+    color: white;
+}

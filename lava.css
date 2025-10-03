@@ -1,0 +1,140 @@
+.sticky {
+    position: sticky;
+    top: 0;
+}
+.custom-image {
+    width: 100%;      /* Image width will be 100% of its container */
+    height: auto;     /* Height adjusts automatically to maintain aspect ratio */
+}
+
+
+
+
+a:hover {
+    color: rgb(162, 32, 32);
+    /* background-color: cadetblue; */
+}
+
+img:hover {
+    background-color: black;
+    transform: scale(1.2);
+    transition: ease-in-out;
+
+}
+
+
+
+.i1:hover {
+    transition: 3s;
+    transform: scale(1.2);
+
+}
+
+.i2:hover {
+    transition: 3s;
+    transform: scale(1.2);
+}
+
+.i3:hover {
+    transition: 3s;
+    transform: scale(1.2);
+
+}
+
+.c1 {
+    background-color: red;
+}
+
+.a1:hover {
+    background-color: saddlebrown;
+}
+
+.a2:hover {
+    background-color: saddlebrown;
+}
+
+.back {
+   
+ width: 100%;
+ /* padding-top: 42%; */
+ background-image: url("  https://www.lavamobiles.com/_next/static/media/agni3-home.cb52aa62.jpg");
+ background-repeat: no-repeat; 
+   
+     
+}
+
+.back1 {
+    background-image: url("  https://www.lavamobiles.com/_next/static/media/yuva_bg.1604a596.jpg");
+
+     
+    
+    width: 100%;
+    background-repeat: no-repeat;
+    vertical-align: middle;
+}
+
+.back2 {
+    background-image: url(" https://www.lavamobiles.com/_next/static/media/yuva-5g_bg.d27f9945.jpg");
+
+    width:  2000px;
+ 
+}
+
+.p {
+    text-align: left;
+
+}
+
+.d1 {
+    margin-top: 200px;
+}
+
+.n1 {
+    text-align: left;
+    margin-left: 20px;
+    margin-top: 200px;
+}
+
+.container {
+    display: flex;
+}
+
+.text {
+    margin-top: 100px;
+    margin-left: 200px;
+}
+
+.container21 {
+    display: flex;
+    gap: 20px;
+    margin-left: 40px;
+    background-color: black;
+    color: white;
+}
+
+.p123 {
+    margin-left: 40px;
+    background-color: black;
+    color: ghostwhite;
+}
+
+.p01 {
+    color: white;
+}
+
+@media (min-width:1px) and(max-width:426px) {
+    .back {
+       
+         width: 100%;
+    }
+    .back1 {
+     
+        width: 100%;
+       
+    }
+    .back2 {
+     width: 100%;
+      
+
+    }
+}
